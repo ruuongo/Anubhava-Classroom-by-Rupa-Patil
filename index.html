@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anubhava Classrooms | Spark-to-Commit™ lesson builder</title>
+<meta name="description" content="Your topic in. A ready experiential lesson out. A free Spark-to-Commit™ lesson builder for Grade 11 and 12 teachers, by Rupa Patil.">
+<meta property="og:title" content="Anubhava Classrooms | Spark-to-Commit™ lesson builder">
+<meta property="og:description" content="Your topic in. A ready experiential lesson out. 80% experience, 20% explanation.">
+<meta name="theme-color" content="#0B5563">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B5563'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='800' font-size='34' text-anchor='middle' fill='%23F4A300'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: warm, calm, confident; a trusted facilitator, not a gadget.
+IDEA: peacock and marigold, two colours every Indian classroom knows; marigold marks what students do, peacock carries the structure.
+PICTURE: the builder itself; on How it works, the six-step loop mapped to Kolb's cycle.
+COLOUR and TYPE: peacock #0B5563, marigold #F4A300, mist #F5FAF9, ink #0F2328; Poppins headings, Noto Sans body.
+LAYOUT: one calm column on phones, two-column hero on desktop.
+*/
+:root{
+  --pea:#0B5563; --pea-d:#073F4A; --pea-l:#E3F0EF; --pea-50:#F5FAF9;
+  --mari:#F4A300; --mari-l:#FFF1D2; --mari-d:#7A5200;
+  --ink:#0F2328; --ink-2:#38494D; --muted:#66777B; --line:#D6E3E2; --rule:#E7EFEE; --paper:#FFFFFF;
+  --head:'Poppins',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --body:'Noto Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--pea-50);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--head);color:var(--ink);line-height:1.15;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,46px);font-weight:700;letter-spacing:-.4px}
+h2{font-size:clamp(22px,4vw,28px);font-weight:700}
+a{color:var(--pea);text-decoration-thickness:1.5px;text-underline-offset:3px}
+button{font:inherit}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+.hl{background:linear-gradient(transparent 58%, var(--mari-l) 58%);padding:0 .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hand{font-family:var(--head);color:var(--pea);font-weight:600;font-size:14px}
+.muted{color:var(--muted)} .small{font-size:14px}
+.top{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:8px}
+.logo{display:flex;align-items:center;gap:9px;font-family:var(--head);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.logo span{display:inline-flex;width:30px;height:30px;border-radius:9px;background:var(--pea);color:var(--mari);align-items:center;justify-content:center;font-size:17px;font-weight:800}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a,.nav button{color:var(--ink-2);text-decoration:none;font-size:15px;padding:9px 11px;border-radius:9px;font-weight:600;white-space:nowrap;background:none;border:0;cursor:pointer}
+.nav a:hover,.nav button:hover{background:var(--pea-l);color:var(--pea)}
+.nav a.on{color:var(--pea);background:var(--pea-l)}
+.nav .newbtn{background:var(--mari);color:var(--ink);margin-left:6px}
+.nav .newbtn:hover{background:#E59800;color:var(--ink)}
+.nav .menu-b{display:none}
+@media(max-width:760px){.nav .wide{display:none}.nav .menu-b{display:inline-block}}
+@media(max-width:400px){.logo{font-size:16px}.logo span{width:26px;height:26px;font-size:15px}.nav a,.nav button{font-size:14px;padding:8px 8px}}
+main{min-height:70vh;padding:26px 0 50px}
+footer{border-top:1px solid var(--line);color:var(--ink-2);font-size:13.5px;padding:22px 0 100px;text-align:center;background:var(--paper)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:11px 20px;border-radius:12px;border:1.5px solid var(--pea);background:var(--paper);color:var(--pea);font-family:var(--head);font-weight:600;font-size:15.5px;cursor:pointer;text-decoration:none;transition:background .15s,transform .1s}
+.btn:hover{background:var(--pea-l)}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--mari);border-color:var(--mari);color:var(--ink)}
+.btn.primary:hover{background:#E59800}
+.btn.dark{background:var(--pea);border-color:var(--pea);color:#fff}
+.btn.dark:hover{background:var(--pea-d)}
+.btn.small{min-height:42px;padding:8px 14px;font-size:14px}
+.btn.ghost{border-color:transparent;background:transparent;text-decoration:underline;padding-left:4px;padding-right:4px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--mari);outline-offset:2px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.hero{display:grid;gap:26px;padding:6px 0 18px}
+@media(min-width:820px){.hero{grid-template-columns:1.1fr .9fr;align-items:center}}
+.hero p.lead{font-size:18px;color:var(--ink-2);max-width:560px;margin:0 0 22px}
+.badge{display:inline-block;background:var(--pea-l);color:var(--pea);font-family:var(--head);font-weight:600;font-size:13px;border-radius:30px;padding:4px 12px;margin-bottom:14px}
+.split{border-radius:18px;padding:20px;background:var(--paper);border:1px solid var(--line)}
+.split h3{font-size:17px;margin-bottom:12px}
+.bar8020{display:flex;height:50px;border-radius:12px;overflow:hidden;font-family:var(--head);font-weight:600}
+.bar8020 .e{flex:8;background:var(--mari);color:var(--ink);display:flex;align-items:center;padding:0 14px;font-size:15px}
+.bar8020 .t{flex:2;background:var(--pea);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;text-align:center;line-height:1.1}
+.split .notes{display:flex;justify-content:space-between;margin-top:8px;font-size:14px}
+.steps6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.s6{border-radius:12px;padding:9px 6px;text-align:center}
+.s6 b{display:block;font-family:var(--head);font-size:15px;font-weight:600}
+.s6 small{color:var(--ink-2);font-size:12.5px}
+.s6:not(.t){background:var(--mari-l)}
+.s6.t{background:var(--pea-l);color:var(--pea)}
+.kolb{margin-top:12px;font-size:14px;color:var(--ink-2)}
+.panel{border-radius:16px;padding:18px;background:var(--paper);border:1px solid var(--line)}
+.founder{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:24px 0 30px}
+.founder img{width:60px;height:60px;border-radius:50%;flex:none;object-fit:cover;border:3px solid var(--mari)}
+.founder p{margin:0;font-size:15px}
+.list-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 0;border-bottom:1px solid var(--rule)}
+.list-item:last-child{border-bottom:0}
+.list-item .tt{font-family:var(--head);font-weight:600;color:var(--ink);text-decoration:none;font-size:16px}
+.list-item .meta{font-size:13px;color:var(--muted)}
+.progress{display:flex;gap:6px;margin:0 0 22px}
+.progress .p{flex:1;text-align:center;font-size:12px;color:var(--muted);font-weight:600;cursor:pointer;background:none;border:0;padding:0;line-height:1.25}
+.progress .p i{display:block;height:7px;border-radius:5px;background:var(--line);margin-bottom:6px}
+.progress .p.done i{background:var(--pea)}
+.progress .p.on{color:var(--ink)}
+.progress .p.on i{background:var(--mari)}
+.step-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.step-head h2{margin:0}
+.kicker{font-family:var(--head);color:var(--pea);font-weight:600;font-size:14px;margin-bottom:4px}
+.watch{font-size:14.5px;white-space:nowrap;background:var(--pea-l);border:0;color:var(--pea);cursor:pointer;padding:7px 12px;border-radius:30px;font-weight:600}
+label.l{display:block;font-weight:600;font-size:15px;margin:18px 0 6px}
+label.l .opt{font-weight:400;color:var(--muted);font-size:13.5px}
+input[type=text],input[type=number],select,textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;font:inherit;font-size:16px;background:var(--paper);color:var(--ink)}
+input:focus,textarea:focus{border-color:var(--pea);outline:none;box-shadow:0 0 0 3px var(--pea-l)}
+textarea{min-height:92px;resize:vertical}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+@media(max-width:520px){.grid2.stack2{grid-template-columns:1fr}}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;min-width:52px;padding:8px 15px;border:1.5px solid var(--line);background:var(--paper);border-radius:30px;font-weight:600;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--pea);border-color:var(--pea);color:#fff}
+.other-min{display:inline-flex;align-items:center;gap:6px}
+.other-min input{width:92px}
+.err{color:#B42318;font-size:15px;font-weight:600;margin-top:12px}
+.cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+.card-opt{position:relative;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:15px 16px 14px;cursor:pointer;color:var(--ink);width:100%;transition:border-color .15s}
+.card-opt:hover{border-color:var(--pea)}
+.card-opt h3{font-size:17px;margin:0 0 4px;padding-right:32px;font-weight:600}
+.card-opt p{margin:0;font-size:14.5px;line-height:1.5;color:var(--ink-2)}
+.card-opt .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.tag{font-size:12px;font-weight:600;background:var(--pea-l);color:var(--pea);border-radius:20px;padding:2px 9px}
+.tag.sig{background:var(--mari);color:var(--ink)}
+.card-opt .note{display:block;margin-top:7px;font-size:13px;color:var(--mari-d);font-weight:600}
+.card-opt.on{border-color:var(--pea);background:var(--pea-50);box-shadow:0 0 0 2px var(--pea) inset}
+.card-opt.on::after{content:"✓";position:absolute;top:12px;right:12px;width:28px;height:28px;border-radius:50%;background:var(--pea);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);z-index:15;padding:10px 0 calc(10px + env(safe-area-inset-bottom))}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.bar .saved{font-size:13px;color:var(--pea);text-align:center;flex:1;font-weight:600}
+.summary dt{font-weight:600;font-size:14.5px;margin-top:12px}
+.summary dd{margin:2px 0 0}
+.summary .edit{font-size:13.5px;margin-left:6px}
+.lesson-head{border-radius:18px;padding:20px;margin-bottom:16px;background:var(--paper);border:1px solid var(--line)}
+.lesson-head h1{font-size:clamp(24px,5vw,34px);margin-bottom:8px}
+.pill{display:inline-block;background:var(--pea-l);color:var(--pea);border-radius:20px;padding:2px 10px;font-size:13px;font-weight:600;margin:2px 4px 2px 0}
+.bigidea{margin-top:12px;font-weight:600;font-size:17px}
+.timebar{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:14px 0 4px;gap:2px}
+.timebar span{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;background:var(--mari);color:var(--ink)}
+.timebar span.t{background:var(--pea);color:#fff}
+.tb-note{display:flex;justify-content:space-between;font-size:14px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.stepblock{border-radius:16px;padding:16px 16px 12px;margin-bottom:12px;background:var(--paper);border:1px solid var(--line)}
+.stepblock .sh{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.stepblock .num{width:32px;height:32px;border-radius:50%;background:var(--pea);color:#fff;font-family:var(--head);font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.stepblock h3{margin:0;font-size:19px;font-weight:600}
+.stepblock .min{margin-left:auto;background:var(--mari-l);color:var(--mari-d);border-radius:20px;padding:2px 10px;font-size:13px;font-weight:700;white-space:nowrap}
+.stepblock .purpose{color:var(--ink-2);font-size:14.5px;margin:0 0 8px}
+.stepblock h4{font-size:13px;font-weight:700;color:var(--pea);margin:12px 0 4px}
+.stepblock ul{margin:0;padding-left:20px}
+.stepblock li{margin:3px 0}
+.stepblock .say li{font-style:italic}
+.prep{background:var(--mari-l);border-radius:10px;padding:8px 11px;font-size:14px;margin-top:10px}
+.check{font-size:14px;color:var(--muted);margin-top:12px}
+.hint{font-size:13.5px;color:var(--muted)}
+.modal-bg{position:fixed;inset:0;background:rgba(15,35,40,.5);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+@media(min-width:640px){.modal-bg{align-items:center}}
+.modal{background:var(--paper);width:100%;max-width:560px;max-height:88vh;overflow:auto;border-radius:20px 20px 0 0;padding:22px}
+@media(min-width:640px){.modal{border-radius:20px}}
+.modal h2{font-size:21px}
+.opt-row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;cursor:pointer}
+.opt-row:hover{border-color:var(--pea);background:var(--pea-50)}
+.opt-row b{font-family:var(--head);font-weight:600;display:block}
+.opt-row span{display:block;font-size:13.5px;color:var(--muted)}
+.opt-row .ic{font-size:22px;flex:none;width:30px;text-align:center}
+.vid{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.soon{background:var(--pea-50);border:1.5px dashed var(--line);border-radius:14px;padding:26px 16px;text-align:center;color:var(--muted)}
+.toast{position:fixed;left:50%;top:74px;transform:translateX(-50%);background:var(--pea);color:#fff;padding:11px 18px;border-radius:12px;font-size:14.5px;z-index:60;max-width:90vw;text-align:center}
+.section{margin:36px 0}
+.loop{border-radius:18px;background:var(--paper);border:1px solid var(--line);padding:12px}
+.loop svg{width:100%;height:auto;display:block}
+.loop .tall{display:none}
+@media(max-width:640px){.loop .wide-svg{display:none}.loop .tall{display:block;max-width:420px;margin:0 auto}}
+.kolbmap{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:14px}
+.kolbmap div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14.5px}
+.kolbmap b{display:block;font-family:var(--head);font-weight:600;color:var(--pea)}
+.how-step{display:flex;gap:14px;border-radius:16px;padding:16px;margin-bottom:12px;background:var(--paper);border:1px solid var(--line)}
+.how-step .num{width:36px;height:36px;border-radius:50%;background:var(--pea);color:#fff;font-family:var(--head);font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.how-step h3{margin:0 0 2px;font-size:19px;font-weight:600}
+.how-step p{margin:0 0 8px}
+.out-grid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:700px){.out-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.out{border-radius:16px;padding:16px;background:var(--paper);border:1px solid var(--line)}
+.out h3{font-size:17px;margin-bottom:6px;font-weight:600}
+.out .mini{height:92px;border-radius:10px;margin-bottom:12px;background:var(--pea-50);position:relative;overflow:hidden}
+.photo{border-radius:16px;overflow:hidden;background:var(--line)}
+.photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--ink-2);padding:8px 2px 0}
+.about-hero{display:grid;gap:24px}
+@media(min-width:760px){.about-hero{grid-template-columns:1.15fr .85fr;align-items:center}}
+.portrait{position:relative;max-width:380px;width:calc(100% - 16px);margin:0 auto}
+@media(max-width:759px){.about-hero .portrait{order:-1;max-width:320px}}
+.portrait::before{content:"";position:absolute;inset:16px -14px -14px 16px;background:var(--mari);border-radius:22px;z-index:0}
+.portrait img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px}
+.portrait .tag-note{position:absolute;z-index:2;left:-8px;bottom:24px;background:var(--pea);color:#fff;border-radius:12px;padding:6px 12px;font-family:var(--head);font-weight:600;font-size:14px;line-height:1.25}
+.portrait .tag-note small{display:block;font-weight:400;font-size:12px;opacity:.9}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+@media(min-width:700px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fact{border-radius:14px;padding:12px 14px;background:var(--paper);border:1px solid var(--line)}
+.fact b{font-family:var(--head);font-size:24px;font-weight:700;display:block;line-height:1.15;color:var(--pea)}
+.fact span{font-size:13.5px;color:var(--ink-2)}
+.clients{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:700px){.clients{grid-template-columns:1fr 1fr}}
+.clients ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.clients li{border-radius:30px;padding:6px 13px;font-weight:600;font-size:14px;background:var(--paper);border:1px solid var(--line)}
+.clients .ps li{background:var(--pea);border-color:var(--pea);color:#fff}
+.gallery{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:560px){.gallery{grid-template-columns:1fr 1fr}}
+.gallery figure.wide{grid-column:1/-1}
+.gallery figure.wide .photo img{aspect-ratio:2/1}
+.clients li.more{background:transparent;border:1px dashed var(--pea);color:var(--pea)}
+.gal-h{font-size:17px;font-weight:600;margin:18px 0 10px}
+.recog{display:grid;gap:18px;align-items:center}
+@media(min-width:700px){.recog{grid-template-columns:200px 1fr}}
+.recog img{border-radius:16px;width:100%;max-width:220px;background:#fff;border:1px solid var(--line)}
+#print-area{display:none}
+.pdoc{font-family:var(--body);color:#0F2328;background:#fff}
+.pdoc .page{width:210mm;height:296.5mm;padding:11mm 11mm 9mm;overflow:hidden;position:relative;background:#fff;display:flex;flex-direction:column}
+.pdoc .page + .page{break-before:page;page-break-before:always}
+.pdoc .ph1{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid #0B5563;padding-bottom:4pt;margin-bottom:6pt}
+.pdoc .ph1 h1{font-family:var(--head);font-size:17pt;margin:0;line-height:1.1}
+.pdoc .ph1 .meta{font-size:8.6pt;color:#38494D;margin-top:2pt}
+.pdoc .ph1 .brand{font-size:7.8pt;text-align:right;color:#38494D}
+.pdoc .ph1 .brand b{color:#0B5563}
+.pdoc .big{font-size:10.4pt;font-weight:700;margin:0 0 6pt;padding:3pt 6pt;background:#FFF1D2;border-radius:3pt}
+.pdoc .tbar{display:flex;height:14pt;border-radius:3pt;overflow:hidden;margin-bottom:6pt;font-size:7.2pt;font-weight:700;gap:1pt}
+.pdoc .tbar span{display:flex;align-items:center;justify-content:center;background:#F4A300;color:#0F2328;white-space:nowrap;overflow:hidden}
+.pdoc .tbar span.t{background:#0B5563;color:#fff}
+.pdoc .grid{display:grid;grid-template-columns:1fr 1fr;gap:6pt;flex:1;align-content:start}
+.pdoc .st{border:.9pt solid #B9CFCD;border-radius:5pt;padding:5pt 7pt;break-inside:avoid}
+.pdoc .st h3{font-family:var(--head);font-size:11.5pt;margin:0 0 1pt;display:flex;justify-content:space-between;align-items:center;color:#0B5563}
+.pdoc .st h3 span{font-size:8.2pt;background:#FFF1D2;color:#7A5200;border-radius:8pt;padding:0 5pt}
+.pdoc .st .pp{font-size:8.6pt;color:#38494D;margin:0 0 2pt}
+.pdoc .st h4{font-size:7.6pt;margin:3pt 0 1pt;color:#0B5563}
+.pdoc .st ul{margin:0;padding-left:10pt}
+.pdoc .st li{margin:0 0 1.2pt;font-size:9.2pt;line-height:1.3}
+.pdoc .st .prep{font-size:8.4pt;background:#FFF1D2;padding:2pt 4pt;margin-top:3pt;border-radius:2pt}
+.pdoc .foot{display:flex;justify-content:space-between;font-size:7.4pt;color:#555;margin-top:5pt;border-top:.6pt solid #ccc;padding-top:3pt}
+.pdoc.dense .st li{font-size:8.2pt;margin:0;line-height:1.22}
+.pdoc.dense .st .pp,.pdoc.dense .st .prep{font-size:7.6pt}
+.pdoc.dense .st h4{font-size:7pt;margin:2pt 0 0}
+.pdoc.dense .st h3{font-size:10.5pt}
+.pdoc.dense .grid{gap:4pt}
+.pdoc.dense .st{padding:4pt 6pt}
+.pdoc.dense .ph1 h1{font-size:14pt}
+.pdoc.dense .big{font-size:9pt}
+.pdoc .pocket{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);flex:1;border:1pt dashed #999}
+.pdoc .pc{border:1pt dashed #999;padding:8pt 10pt;display:flex;flex-direction:column;overflow:hidden}
+.pdoc .pc .ptop{display:flex;justify-content:space-between;align-items:center;margin-bottom:3pt}
+.pdoc .pc .n{display:inline-flex;width:16pt;height:16pt;border-radius:50%;background:#0B5563;color:#fff;align-items:center;justify-content:center;font-weight:700;font-size:9pt}
+.pdoc .pc h3{font-family:var(--head);font-size:15pt;margin:0;line-height:1.1;color:#0B5563}
+.pdoc .pc .m{font-size:9pt;font-weight:700;background:#FFF1D2;color:#7A5200;border-radius:8pt;padding:0 6pt}
+.pdoc .pc .what{font-size:8.6pt;color:#38494D;margin-bottom:3pt}
+.pdoc .pc ul{margin:0;padding-left:11pt}
+.pdoc .pc li{font-size:9.4pt;line-height:1.3;margin-bottom:1.5pt}
+.pdoc .pc .tp{margin-top:auto;font-size:7.8pt;color:#555;border-top:.6pt solid #ddd;padding-top:2pt}
+.pdoc .sgrid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;flex:1;border:1pt dashed #999}
+.pdoc .sc{border:1pt dashed #999;padding:11pt 13pt;display:flex;flex-direction:column}
+.pdoc .sc .brand{font-size:7.6pt;color:#0B5563;font-weight:700}
+.pdoc .sc h2{font-family:var(--head);font-size:16pt;margin:2pt 0 2pt;color:#0F2328}
+.pdoc .sc h2 span{border-bottom:3pt solid #F4A300}
+.pdoc .sc .topic{font-size:8.6pt;color:#38494D;margin-bottom:6pt}
+.pdoc .sc .q{font-size:10.4pt;font-weight:700;margin-top:9pt}
+.pdoc .sc .ln{border-bottom:.8pt solid #999;height:19pt}
+.pdoc .sc .box{display:inline-block;width:9pt;height:9pt;border:.8pt solid #333;margin-right:4pt;vertical-align:-1pt}
+.pdoc .sc .sign{margin-top:auto;font-size:8.8pt;display:grid;grid-template-columns:1fr 1fr;gap:6pt 10pt;padding-top:8pt}
+.pdoc .sc .sign div{border-bottom:.8pt solid #999;padding-top:12pt}
+.pdoc .cut{font-size:7.4pt;color:#777;text-align:center;margin-bottom:3pt}
+@media print{
+  @page{size:A4;margin:0}
+  html,body{background:#fff}
+  main,.top,footer,.bar,.toast,.modal-bg{display:none!important}
+  #print-area{display:block}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#/"><span>A</span>Anubhava Classrooms</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#/how" data-r="how" class="wide">How it works</a>
+    <a href="#/about" data-r="about" class="wide">About</a>
+    <a href="#/my-lessons" data-r="my-lessons" class="wide">My lessons</a>
+    <button class="menu-b" id="menu-b" aria-label="More pages">Menu</button>
+    <a href="#/create" data-r="create" class="newbtn" id="nav-new">+ New</a>
+  </nav>
+</div></header>
+<main><div class="wrap" id="app"></div></main>
+<footer><div class="wrap">
+  <b>Anubhava Classrooms</b> by Rupa Patil &nbsp;|&nbsp; Faculty Fellow &nbsp;|&nbsp; AICW 2026<br>
+  <a href="#/how">How it works</a> · <a href="#/about">About</a> · <a href="https://weekendnuts.com" target="_blank" rel="noopener">weekendnuts.com</a><br>
+  <span class="muted">Saved on this device only. No login, no personal data.</span>
+</div></footer>
+<div id="print-area"></div>
+<script>
+{
+/* ===================== CONTENT (edit here) ===================== */
+const VIDEOS = { // paste unlisted YouTube video IDs when recorded
+  Spark:"", Do:"", Reflect:"", Learn:"", Apply:"", Commit:""
+};
+const SUBJECTS = ["English","Economics","Business Studies","Accountancy","Political Science","History","Geography","Sociology","Psychology","Kannada","Hindi","Commerce","Life skills"];
+
+const SPARKS = [
+ {id:"stand", name:"Stand If You Agree", how:"Teacher reads 3 bold claims about the topic. Stand to agree, stay seated to disagree. One stander and one sitter say why."},
+ {id:"clap", name:"Clap Wave", how:"One clap travels bench by bench across the room. Time it, then try to beat the time twice."},
+ {id:"fib", name:"Spot the Fib", how:"Teacher says 3 statements about the topic. One is false. Hands on heads for the fib."},
+ {id:"air", name:"Air Write", how:"Write the topic's key word in the air with a finger, then an elbow, then a nose. Say it together, loud, then in a whisper."},
+ {id:"number", name:"Number Guess", how:"Teacher asks a surprising number question linked to the topic. Hands up for low, middle or high. Reveal the answer."},
+ {id:"silent", name:"Silent Act", how:"In pairs, one faces the board, one faces away. Teacher writes a topic word. The partner who can see acts it out without words. Swap."},
+ {id:"count", name:"Count and Swap", how:"The class counts to 30, bench by bench. On every multiple of 5, say a word linked to the topic instead of the number."},
+ {id:"finish", name:"Finish My Line", how:"Teacher starts a sentence about the topic. Pairs finish it in 30 seconds. Three volunteers share."}
+];
+const DOS = [
+ {id:"role", name:"Role-Play", how:"Pairs or bench groups act out a short scene that shows the key point in real life. Two groups perform."},
+ {id:"freeze", name:"Freeze Frame", how:"Groups make a still \"photo\" with their bodies that shows the key point. The class guesses what it shows."},
+ {id:"sort", name:"Sort and Rank", how:"Groups sort 5 to 6 items (spoken or written on the board) in order of importance and explain the top one."},
+ {id:"debate", name:"Two-Sides Debate", how:"One side of the room argues for, the other against. Each side gets 3 short turns."},
+ {id:"draw", name:"Draw It", how:"In pairs, students sketch the key idea as a simple picture or flow in 3 minutes. Three pairs show and explain."},
+ {id:"case", name:"Three-Line Case", how:"Teacher reads a 3-line real-life case. Bench groups decide what should happen and why."}
+];
+const COMMITS = [
+ {id:"c24", name:"24-Hour Challenge", sig:true, how:"Each student writes one key takeaway and one action to take in the next 24 hours."},
+ {id:"buddy", name:"Buddy Sign-Off", how:"Write one action. A bench partner signs it and checks on it in the next class."},
+ {id:"teach", name:"Teach It in 60 Seconds", how:"Explain the key idea to a partner in 60 seconds. Swap."},
+ {id:"wall", name:"Commit Wall", how:"Write the action on a sticky note or paper slip and stick it on the wall on the way out."},
+ {id:"note", name:"Note to Self", how:"Write two lines to yourself, fold the note and open it in the next class."},
+ {id:"audio", name:"Audio Lesson to Myself", how:"Record a 30-second voice note on the lesson and the action. Where phones are not allowed, record it at home tonight."},
+ {id:"declare", name:"Stand and Declare", sig:true, how:"Five volunteers stand and read their action aloud. The class claps once for each."},
+ {id:"c24730", name:"24-7-30 Challenge", sig:true, unit:true, how:"A card with actions at 24 hours, 7 days and 30 days, signed by the student and a buddy."}
+];
+const SAMPLES = [
+ {subject:"English",grade:"12",topic:"The Last Lesson",kps:["Franz regrets not learning French","M. Hamel's last lesson and his love for the language","What our own language means to us"],spark:"finish",doo:"freeze",commit:"note"},
+ {subject:"English",grade:"11",topic:"The Portrait of a Lady",kps:["The grandmother's daily life with the author in the village","The growing distance as he grows up and moves to the city","Her quiet dignity"],spark:"stand",doo:"role",commit:"c24"},
+ {subject:"Economics",grade:"12",topic:"Demand and the law of demand",kps:["What demand means","When price rises, quantity demanded falls, other things being equal","Income, related goods and tastes shift demand"],spark:"number",doo:"sort",commit:"teach"},
+ {subject:"Economics",grade:"12",topic:"Money and banking",kps:["Why barter fails and money helps","The functions of money","How banks create credit"],spark:"fib",doo:"role",commit:"c24"},
+ {subject:"Business Studies",grade:"12",topic:"Principles of management",kps:["What principles of management are","Fayol's principles with everyday examples","Taylor's scientific management"],spark:"clap",doo:"case",commit:"buddy"},
+ {subject:"Business Studies",grade:"12",topic:"Consumer protection",kps:["Why consumers need protection","Consumer rights","Where and how to complain"],spark:"stand",doo:"debate",commit:"declare"},
+ {subject:"Accountancy",grade:"11",topic:"Bank reconciliation statement",kps:["Why cash book and pass book balances differ","Common causes of the difference","How to prepare the statement"],spark:"number",doo:"sort",commit:"teach"},
+ {subject:"Political Science",grade:"11",topic:"Rights",kps:["What rights are","Why we need them","Rights and duties go together"],spark:"air",doo:"debate",commit:"wall"},
+ {subject:"History",grade:"12",topic:"The Harappan civilisation",kps:["Planned cities and drainage","Crafts, seals and trade","How archaeologists rebuild the past"],spark:"silent",doo:"draw",commit:"note"},
+ {subject:"Geography",grade:"12",topic:"Water resources",kps:["How India uses its water","Why water is scarce in many places","Conservation through rainwater harvesting and watershed management"],spark:"count",doo:"case",commit:"c24730"}
+];
+const STEP_INFO = {
+ Spark:{purpose:"Open the room. Wake everyone up and point them at the topic.", icon:"⚡"},
+ Do:{purpose:"Students try something built on the key points.", icon:"✋"},
+ Reflect:{purpose:"Students make sense of what just happened.", icon:"💭"},
+ Learn:{purpose:"Name the concept and link it back to the activity.", icon:"📘"},
+ Apply:{purpose:"Use the idea on an exam question and in real life.", icon:"🎯"},
+ Commit:{purpose:"Every student leaves with one action.", icon:"✍️"}
+};
+const ORDER = ["Spark","Do","Reflect","Learn","Apply","Commit"];
+
+
+/* ===================== STORAGE (device only) ===================== */
+const mem = {};
+const store = {
+  get(k){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : (mem[k]||null);}catch(e){ return mem[k]||null; } },
+  set(k,v){ mem[k]=v; try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} },
+  del(k){ delete mem[k]; try{ localStorage.removeItem(k);}catch(e){} }
+};
+const DATA_VERSION = 1;
+const lessons = () => (store.get("ac_lessons")||[]);
+const saveLessons = l => store.set("ac_lessons", l);
+
+/* ===================== HELPERS ===================== */
+const $ = s => document.querySelector(s);
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const clean = s => String(s||"").replace(/[\u2014\u2013]/g, ", ").replace(/\s+/g," ").trim();
+const uid = () => Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const byId = (arr,id) => arr.find(x=>x.id===id);
+function toast(msg){ const t=document.createElement("div"); t.className="toast"; t.textContent=msg; document.body.appendChild(t); setTimeout(()=>t.remove(),2600); }
+function fmtDate(ts){ return new Date(ts).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}); }
+const stripDot = s => clean(s).replace(/[.\s]+$/,"");
+
+/* ===================== TIMINGS (code, not AI) ===================== */
+function timings(total){
+  total = Math.max(30, Math.min(90, parseInt(total)||45));
+  const edge = Math.max(3, Math.min(5, Math.round(total*0.07)));
+  const t = {Spark:edge, Commit:edge, Learn:Math.round(total*0.20)};
+  const rest = total - t.Spark - t.Commit - t.Learn;
+  t.Reflect = Math.round(rest*0.27); t.Apply = Math.round(rest*0.27);
+  t.Do = rest - t.Reflect - t.Apply;
+  return t;
+}
+/* ===================== LESSON ENGINE (templates) ===================== */
+function buildLesson(L){
+  const topic = clean(L.topic);
+  const kps = (L.kps||[]).map(stripDot).filter(Boolean);
+  const K1 = kps[0]||topic, K2 = kps[1]||K1, K3 = kps[2]||K2;
+  const n = parseInt(L.size)||60;
+  const T = timings(L.minutes);
+  const sp = byId(SPARKS,L.spark), dd = byId(DOS,L.doo), cm = byId(COMMITS,L.commit);
+  const groups = Math.max(2, Math.round(n/6));
+  const steps = {};
+
+  // ---------- SPARK ----------
+  const S = {
+    stand:{say:[`Everyone, listen. I will read 3 claims about ${topic}.`,`If you agree, stand up. If you disagree, stay seated.`,`Claim 1: "${K1}."`,`Claim 2: "${K2}."`,`Claim 3: "${K3}."`,`One person standing and one person sitting, tell us why.`],
+           doo:["Stand or sit for each claim","Two students explain their choice"], prep:`Turn each key point into a bold one-line claim students can agree or disagree with.`},
+    clap:{say:[`We will send one clap across the room, bench by bench. I will time it.`,`Ready? Start!`,`That took [time]. Can we beat it? Again!`,`One last time, faster!`,`That is how fast an idea travels when everyone joins in. Today's idea: ${topic}.`],
+           doo:["Each bench claps once, in turn, as fast as possible","Try to beat the time twice"], prep:`Keep a watch or phone timer ready.`},
+    fib:{say:[`I will say 3 things about ${topic}. One of them is false.`,`When you hear the fib, put your hands on your head.`,`1. "${K1}."`,`2. "${K2}."`,`3. [Your false statement: change one word in "${K3}".]`,`Which one was the fib? Why?`],
+           doo:["Listen to 3 statements","Hands on heads for the false one"], prep:`Write 3 short statements: 2 true from your key points, 1 false (change one word in a true one).`},
+    air:{say:[`Everyone, stand up. Write "${topic}" in the air with your finger.`,`Now with your elbow. Now with your nose!`,`Together, loud: "${topic}!"`,`Now in a whisper: "${topic}."`,`Sit down. Today, this word will make sense in a new way.`],
+           doo:["Write the word in the air three ways","Say it together, loud and then soft"], prep:`If the topic name is long, pick one key word from it.`},
+    number:{say:[`Guess this number: [your number question about ${topic}].`,`Hands up if you think it is low.`,`Hands up for middle.`,`Hands up for high.`,`The answer is [number]. Why do you think it is so?`],
+           doo:["Guess low, middle or high","Hear the answer and react"], prep:`Find one surprising number linked to ${topic} in your textbook or notes, and decide what counts as low, middle and high.`},
+    silent:{say:[`Pairs: partner A faces the board, partner B faces the back.`,`I will write a word. Partner A, act it out with no words. Partner B, guess.`,`Word 1: [a key word from "${K1}"].`,`Swap places. Word 2: [a key word from "${K2}"].`],
+           doo:["Act out the word with no talking","Guess, then swap roles"], prep:`Pick 2 key words, one from each of your first two key points.`},
+    count:{say:[`Let us count to 30, bench by bench.`,`On 5, 10, 15, 20, 25 and 30, do not say the number. Say a word linked to ${topic} instead.`,`If someone slips, we start again!`,`Ready? One!`],
+           doo:["Count aloud, bench by bench","Swap every multiple of 5 for a topic word"], prep:`Be ready to suggest a word if a bench gets stuck.`},
+    finish:{say:[`Finish my sentence with your partner. You have 30 seconds.`,`"One thing I already know about ${topic} is…"`,`Three volunteers, share yours.`],
+           doo:["Finish the sentence in pairs","Three volunteers share"], prep:`Note 2 or 3 answers to come back to in the Learn step.`}
+  }[L.spark];
+  steps.Spark = {teacherSays:S.say, studentsDo:S.doo, prep:S.prep, tips:[`Keep it to ${T.Spark} minutes. Energy matters more than perfect answers.`]};
+
+  // ---------- DO ----------
+  const d = T.Do;
+  const D = {
+    role:{say:[`In bench groups, plan a 1-minute scene that shows this in real life: "${K1}".`,`Groups near the window, show this instead: "${K2}".`,`You have ${Math.max(3,d-6)} minutes to plan. Then two groups will perform.`,`Audience: watch for the big idea in each scene.`],
+          doo:["Plan a short scene with 2 to 4 roles","Two groups perform for 1 minute each","The class spots the key idea"], prep:`Write the two scene prompts on the board before class.`},
+    freeze:{say:[`In bench groups, make a still "photo" with your bodies that shows: "${K1}".`,`No talking, no moving. You have 2 minutes to plan.`,`Freeze! Class, what do you see?`,`Round 2: show "${K2}".`],
+          doo:["Plan a frozen scene with the group","Hold it for 10 seconds","The class guesses what it shows"], prep:`Choose 3 or 4 benches to show their frame, so it fits in ${d} minutes.`},
+    sort:{say:[`I have written 6 items about ${topic} on the board.`,`In bench groups, put them in order: most important first.`,`You have ${Math.max(4,d-5)} minutes. Be ready to explain your number 1.`,`Three groups, tell us your number 1 and why.`],
+          doo:["Sort the items in order of importance","Agree on a number 1 as a group","Three groups explain their choice"], prep:`Write 5 or 6 items about ${topic} on the board, taken from your key points and notes. Include "${K1}" and "${K2}".`},
+    debate:{say:[`Motion: "${kps.length>1?`${K1} matters more than ${K2}`:`${K1} matters in real life`}."`,`This side of the room argues for. That side argues against.`,`2 minutes to prepare in benches. Then each side gets 3 turns of 30 seconds.`,`Listen and build on the last speaker.`],
+          doo:["Prepare points in benches","Each side takes 3 short turns","Listen and respond"], prep:`Write the motion on the board. Keep a timer for the 30-second turns.`},
+    draw:{say:[`With your partner, draw "${K1}" as a simple picture or flow.`,`You have 3 minutes. No art skills needed. Boxes and arrows are fine.`,`Now add "${K2}" to your drawing.`,`Three pairs, show and explain your drawing.`],
+          doo:["Sketch the idea in pairs","Add the second key point","Three pairs show and explain"], prep:`Students need a notebook page and a pen only.`},
+    case:{say:[`Listen to this case. [Read your 3-line case.]`,`In bench groups: what should happen, and why?`,`Use this idea in your answer: "${K1}".`,`You have ${Math.max(4,d-5)} minutes. Then three groups share.`],
+          doo:["Listen to the case","Decide in bench groups what should happen","Three groups share their decision"], prep:`Write a 3-line real-life case. Line 1: who and where (a person in your town). Line 2: a problem linked to "${K1}". Line 3: the choice they must make.`}
+  }[L.doo];
+  steps.Do = {teacherSays:D.say, studentsDo:D.doo, prep:D.prep, tips:[`With about ${groups} bench groups, pick only 2 or 3 to share so you stay on time.`]};
+
+  // ---------- REFLECT ----------
+  const reflectQ = [
+    `What happened during the ${dd.name}? What did you notice?`,
+    `What did the ${dd.name} show us about ${topic}?`,
+    `Where have you seen this in your own life, family or town?`
+  ];
+  steps.Reflect = {teacherSays:["Let us talk about what just happened.", ...reflectQ], studentsDo:["Think for 30 seconds, then share with a partner","3 or 4 students share with the class"], tips:["Wait 5 seconds after each question before you take answers."]};
+
+  // ---------- LEARN ----------
+  const learnPoints = kps.length ? kps.slice() : [topic];
+  if (clean(L.hl)) learnPoints.push("From your notes: " + clean(L.hl).split(/(?<=[.!?])\s+/)[0]);
+  steps.Learn = {teacherSays:[`Let us name what we just learned about ${topic}.`, `Remember the ${dd.name}? Link each point below to a moment from it.`, `Copy these points into your notebook.`], studentsDo:["Listen and connect the activity to the concept","Note the key points"], learn:learnPoints, tips:["Point back to moments from the Do step by name. It makes the idea stick."]};
+
+  // ---------- APPLY ----------
+  const examVerb = /accountancy/i.test(L.subject) ? `Solve one textbook question on ${topic}. Then explain in 2 lines: ${K1}.` : `With one example, explain: ${K1}. (3 marks)`;
+  const apply = {exam: examVerb, real: `Where could you see "${K2}" in your town or at home this week?`};
+  steps.Apply = {teacherSays:[`Two questions. Answer in pairs on paper.`,`Exam question: ${apply.exam}`,`Real-life question: ${apply.real}`], studentsDo:["Answer both questions in pairs","Two pairs share their answers"], tips:["Collect two answers to use as models in the next class."]};
+
+  // ---------- COMMIT ----------
+  const C = {
+    c24:{say:[`Take out a page. Write two things.`,`One key takeaway from today.`,`One action you will take in the next 24 hours.`,`Tomorrow, I will ask three of you how it went.`], card:{title:"24-Hour Challenge", q:["My one key takeaway:","One action I commit to take in the next 24 hours:"], sign:["My name","Date"]}},
+    buddy:{say:[`Write one action you will take before our next class.`,`Swap with your bench partner. Read it and sign it.`,`Next class, check on your buddy.`], card:{title:"Buddy Sign-Off", q:["My one action before the next class:"], sign:["My name","My buddy","Buddy's signature","Our check-in day"]}},
+    teach:{say:[`Turn to your partner. Teach them today's key idea in 60 seconds.`,`Go! … Now swap.`,`Write down one thing your partner asked or added.`], card:{title:"Teach It in 60 Seconds", q:["The key idea, in my own words:","I taught it to:","One thing they asked or added:"], sign:["My name","Date"]}},
+    wall:{say:[`Write one action on a slip of paper.`,`On your way out, stick it on the wall.`,`Next class, we will read a few aloud.`], card:{title:"Commit Wall", q:["My action (for the wall):","I will do it by:"], sign:["My name","Date"]}},
+    note:{say:[`Write two lines to yourself about today.`,`Fold it. Do not show anyone.`,`Open it at the start of our next class.`], card:{title:"Note to Self", q:["Dear me, today I learnt…","Next class, I want to…"], sign:["My name","Date"]}},
+    audio:{say:[`Tonight, record a 30-second voice note to yourself.`,`Say what the lesson was about, the key idea and your action.`,`If phones are allowed here, you can do it now.`], card:{title:"Audio Lesson to Myself", q:["The lesson was about:","The key idea is:","My action is:"], sign:["My name","Recorded on"]}},
+    declare:{say:[`Write: "Starting today, I will…"`,`Five volunteers, stand and read yours aloud.`,`Class, one clap for each.`], card:{title:"Stand and Declare", q:["Starting today, I will…"], sign:["My name","Date"]}},
+    c24730:{say:[`This closes our unit. Fill in the 24-7-30 card.`,`What will you do in 24 hours, in 7 days and in 30 days?`,`Your buddy signs it. Check on each other.`], card:{title:"24-7-30 Challenge", rows:["24 hours","7 days","30 days"], sign:["My name","My buddy","My signature","Buddy's signature"]}}
+  }[L.commit];
+  steps.Commit = {teacherSays:C.say, studentsDo:["Write a personal commitment","Keep the card or note safe"], tips: cm.unit ? ["Best used at the end of a unit or project, not after every lesson."] : [`Keep it to ${T.Commit} minutes. Ring the bell only after every student has written.`]};
+
+  const out = {
+    title: topic,
+    bigIdea: K1,
+    minutes: T,
+    total: Object.values(T).reduce((a,b)=>a+b,0),
+    steps, reflectQ, learnPoints, apply, card:C.card,
+    spark:sp, doo:dd, commit:cm
+  };
+  return out;
+}
+
+/* ===================== RICHER WITH AI PROMPT ===================== */
+
+/* ===================== SHARED TEXT ===================== */
+const APP_URL = location.protocol.startsWith("http") ? location.origin + location.pathname : "https://anubhavaclassrooms.netlify.app";
+const subjOf = L => clean(L.subject) || "General";
+const theoryPct = 20;
+
+/* ===================== RICHER WITH AI PROMPT ===================== */
+function aiPrompt(L, R){
+  const k = (L.kps||[]).filter(Boolean).map((x,i)=>`${i+1}. ${clean(x)}`).join("\n");
+  return `You are an experienced facilitator of experiential learning. Improve this lesson plan for a Grade ${L.grade} ${subjOf(L)} class in India.
+
+Topic: ${clean(L.topic)}${L.sub?` (${clean(L.sub)})`:""}
+Key points:
+${k}
+Class: ${L.size||60} students on fixed benches, ${R.total} minutes, no props except paper and pen.
+${L.extra?`Notes from the teacher: ${clean(L.extra)}\n`:""}
+Keep this exact Spark-to-Commit structure and these exact timings (80% experience, 20% explanation):
+Spark (${R.minutes.Spark} min): ${R.spark.name}. ${R.spark.how}
+Do (${R.minutes.Do} min): ${R.doo.name}. ${R.doo.how}
+Reflect (${R.minutes.Reflect} min): 3 open questions.
+Learn (${R.minutes.Learn} min): link the concept back to the activity.
+Apply (${R.minutes.Apply} min): one exam-style question and one real-life question.
+Commit (${R.minutes.Commit} min): ${R.commit.name}. ${R.commit.how}
+
+Please add:
+1. Ready-to-use content for the Spark and Do (exact statements, case or items to use).
+2. A short story or example from Indian daily life to open the Learn step.
+3. Two extra discussion questions.
+4. Simple teacher words for each step.
+Use only facts a Grade ${L.grade} textbook would contain. Use simple English. Do not use em dashes.`;
+}
+function shareText(L,R){
+  return `${clean(L.topic)} (${subjOf(L)}, Grade ${L.grade}, ${R.total} min)\n`+
+    ORDER.map(s=>`${s} ${R.minutes[s]} min${s==="Spark"?`: ${R.spark.name}`:s==="Do"?`: ${R.doo.name}`:s==="Commit"?`: ${R.commit.name}`:""}`).join("\n")+
+    `\n\nBig idea: ${R.bigIdea}\nMade with Anubhava Classrooms (Spark-to-Commit™): ${APP_URL}`;
+}
+
+/* ===================== DRAFT ===================== */
+const blankDraft = () => ({subject:"",grade:"",topic:"",sub:"",kps:["","",""],hl:"",size:60,minutes:"",extra:"",spark:"",doo:"",commit:"",step:1,editing:null});
+let draft = null;
+function saveDraft(){ store.set("ac_draft", draft); flashSaved(); }
+let savedTimer;
+function flashSaved(){ const s=$("#saved"); if(!s) return; s.textContent="✓ Saved on this device"; clearTimeout(savedTimer); savedTimer=setTimeout(()=>{ if(s) s.textContent=""; },1600); }
+
+/* ===================== ROUTER ===================== */
+function route(){
+  closeModal();
+  const h = location.hash.replace(/^#\/?/,"");
+  const [r, id] = h.split("/");
+  document.querySelectorAll(".nav a[data-r]").forEach(a=>a.classList.toggle("on", a.dataset.r===(r||"")));
+  const bar=$("#bar"); if(bar && r!=="create") bar.remove();
+  window.scrollTo(0,0);
+  if(r==="create") return viewCreate();
+  if(r==="lesson") return viewLesson(id);
+  if(r==="my-lessons") return viewMy();
+  if(r==="how") return viewHow();
+  if(r==="about") return viewAbout();
+  return viewHome();
+}
+window.addEventListener("hashchange", route);
+function go(h){ if(location.hash===h) route(); else location.hash=h; }
+
+/* ===================== HOME ===================== */
+function bar8020(){
+  return `<div class="bar8020" role="img" aria-label="80 percent experience, 20 percent explanation"><div class="e">80% experience</div><div class="t">20% explain</div></div>`;
+}
+function stepsGrid(total){
+  const T = timings(total);
+  return `<div class="steps6">${ORDER.map((s,i)=>`<div class="s6 ${s==="Learn"?"t":""}"><b>${i+1}. ${s}</b><small>${Math.round(T[s]/total*100)}% · ${T[s]} min</small></div>`).join("")}</div>`;
+}
+function viewHome(){
+  const l = lessons().slice(0,3);
+  $("#app").innerHTML = `
+  <section class="hero">
+    <div>
+      <span class="badge">Spark-to-Commit™ lesson builder</span>
+      <h1>Your topic in. <span class="hl">A ready experiential lesson out.</span></h1>
+      <p class="lead">For Grade 11 and 12 teachers, in any subject. Type your topic and key points, pick three activities, and print a lesson your class will do, discuss and act on. Plan it in about 10 minutes.</p>
+      <div class="row"><a class="btn primary" href="#/create" id="go-new">Create a lesson</a><button class="btn" id="try">Try a sample lesson</button></div>
+    </div>
+    <div class="split">
+      <h3>Every lesson, any length</h3>
+      ${bar8020()}
+      <div class="notes"><span class="hand">doing, talking, deciding</span><span class="hand">the concept</span></div>
+      ${stepsGrid(45)}
+      <p class="kolb">Built on <b>Kolb's experiential learning cycle</b>, with an opening Spark and a closing Commit added.</p><p class="hint" style="margin:6px 0 0">Shown for a 45-minute class. Pick any length from 30 to 90 minutes and every step adjusts.</p>
+    </div>
+  </section>
+  <div class="founder"><img src="img/avatar.jpg" alt="Rupa Patil" width="64" height="64"><p>Created by <b>Rupa Patil</b>: 25+ years in the corporate and business world, including 11 years of experiential facilitation with public sector organisations, companies, colleges and universities. <a href="#/about">About Rupa</a></p></div>
+  <h2>My lessons</h2>
+  <div class="panel">${l.length? l.map(itemHTML).join("") + `<p class="small" style="margin:10px 0 0"><a href="#/my-lessons">See all my lessons</a></p>` : `<p class="muted" style="margin:0">No lessons yet. Create your first one, or try a sample to see how it works.</p>`}</div>`;
+  $("#try").onclick = openSamples;
+  $("#go-new").onclick = e => { e.preventDefault(); startNew(); };
+}
+function itemHTML(x){
+  return `<div class="list-item"><div><a class="tt" href="#/lesson/${x.id}">${esc(x.topic)}</a><div class="meta">${esc(subjOf(x))} · Grade ${esc(x.grade)} · ${esc(x.minutes)} min · ${fmtDate(x.updated||x.created)}</div></div><a class="btn small" href="#/lesson/${x.id}">Open</a></div>`;
+}
+function startNew(){
+  const d = store.get("ac_draft");
+  if(d && (d.topic||(d.kps||[]).some(Boolean)) && !d.editing){
+    modal(`<h2>Continue your last lesson?</h2><p>You have an unfinished lesson on <b>${esc(d.topic||"a new topic")}</b>.</p>
+      <div class="row"><button class="btn primary" id="m-cont">Continue</button><button class="btn" id="m-fresh">Start fresh</button></div>`);
+    $("#m-cont").onclick=()=>{ closeModal(); draft=d; go("#/create"); };
+    $("#m-fresh").onclick=()=>{ closeModal(); draft=blankDraft(); saveDraft(); go("#/create"); };
+  } else { draft = (d && !d.editing) ? d : blankDraft(); go("#/create"); }
+}
+
+/* ===================== BUILDER ===================== */
+const BSTEPS = ["My lesson","Spark","Do","Commit","Create"];
+function viewCreate(){
+  if(!draft) draft = store.get("ac_draft") || blankDraft();
+  const s = draft.step||1;
+  const prog = `<div class="progress">${BSTEPS.map((n,i)=>`<button class="p ${i+1===s?"on":""} ${i+1<s?"done":""}" data-go="${i+1}"><i></i>${i+1}. ${n}</button>`).join("")}</div>`;
+  let body = "";
+  if(s===1) body = stepLesson();
+  if(s===2) body = stepCards("Spark","Pick a Spark","Open the room. Each one is short, needs no props and gets the whole class moving or talking.", SPARKS, "spark");
+  if(s===3) body = stepCards("Do","Pick a Do","The activity is built around your key points. This is where most of the learning happens.", DOS, "doo");
+  if(s===4) body = stepCards("Commit","Pick a Commit","Close with action. Every student leaves with one commitment.", COMMITS, "commit");
+  if(s===5) body = stepReview();
+  $("#app").innerHTML = prog + body + `<div class="err" id="err" role="alert"></div>`;
+  let bar = $("#bar"); if(bar) bar.remove();
+  bar = document.createElement("div"); bar.className="bar"; bar.id="bar";
+  bar.innerHTML = `<div class="wrap"><button class="btn" id="back" ${s===1?"disabled":""}>Back</button><span class="saved" id="saved"></span>${s<5?`<button class="btn primary" id="next">Next</button>`:`<button class="btn primary" id="create">Create my lesson</button>`}</div>`;
+  document.body.appendChild(bar);
+  $("#back").onclick = ()=>{ draft.step=Math.max(1,s-1); saveDraft(); viewCreate(); window.scrollTo(0,0); };
+  if($("#next")) $("#next").onclick = ()=>{ const e=validate(s); if(e){ showErr(e); return;} draft.step=s+1; saveDraft(); viewCreate(); window.scrollTo(0,0); };
+  if($("#create")) $("#create").onclick = createLesson;
+  document.querySelectorAll("[data-go]").forEach(b=>b.onclick=e=>{ e.preventDefault(); const t=+b.dataset.go; if(t>s){ for(let k=s;k<t;k++){ const er=validate(k); if(er){ draft.step=k; saveDraft(); viewCreate(); showErr(er); return; } } } draft.step=t; saveDraft(); viewCreate(); window.scrollTo(0,0); });
+  document.querySelectorAll("[data-watch]").forEach(b=>b.onclick=()=>openVideo(b.dataset.watch));
+  wireStep(s);
+}
+function showErr(e){ const el=$("#err"); el.textContent=e; el.scrollIntoView({block:"center",behavior:"smooth"}); }
+function watchBtn(step){ return `<button class="watch" data-watch="${step}">▶ Watch how (1 min)</button>`; }
+const DURS = [35,40,45,50,60];
+function stepLesson(){
+  const d = draft; const isOther = d.minutes && !DURS.includes(+d.minutes);
+  return `<div class="step-head"><div><div class="kicker">Step 1 of 5</div><h2>My lesson</h2></div></div>
+  <p class="muted" style="margin:4px 0 0">Tell us what you are teaching. Your words shape the whole lesson.</p>
+  <div class="grid2 stack2">
+   <div><label class="l" for="f-subject">Subject <span class="opt">(pick or type your own)</span></label><input type="text" id="f-subject" list="subj-list" maxlength="40" autocomplete="off" placeholder="For example: Economics" value="${esc(d.subject)}"><datalist id="subj-list">${SUBJECTS.map(x=>`<option value="${x}">`).join("")}</datalist></div>
+   <div><label class="l">Grade</label><div class="chips">${["11","12"].map(g=>`<button class="chip ${d.grade===g?"on":""}" data-grade="${g}">Grade ${g}</button>`).join("")}</div></div>
+  </div>
+  <label class="l" for="f-topic">Topic</label><input type="text" id="f-topic" maxlength="80" placeholder="For example: Money and banking" value="${esc(d.topic)}">
+  <label class="l" for="f-sub">Subtopic <span class="opt">(optional)</span></label><input type="text" id="f-sub" maxlength="80" value="${esc(d.sub)}">
+  <label class="l" for="f-k0">Key point 1</label><input type="text" id="f-k0" maxlength="120" placeholder="The one idea every student must get" value="${esc(d.kps[0])}">
+  <label class="l" for="f-k1">Key point 2 <span class="opt">(optional)</span></label><input type="text" id="f-k1" maxlength="120" value="${esc(d.kps[1])}">
+  <label class="l" for="f-k2">Key point 3 <span class="opt">(optional)</span></label><input type="text" id="f-k2" maxlength="120" value="${esc(d.kps[2])}">
+  <label class="l" for="f-hl">Lesson highlights <span class="opt">(optional) Paste highlights from your notes</span></label><textarea id="f-hl" maxlength="1500">${esc(d.hl)}</textarea>
+  <label class="l">How long is your class?</label>
+  <div class="chips">${DURS.map(m=>`<button class="chip ${+d.minutes===m?"on":""}" data-min="${m}">${m} min</button>`).join("")}
+    <span class="other-min"><button class="chip ${isOther?"on":""}" id="min-other-b">Other</button><input type="number" id="f-min" min="30" max="90" inputmode="numeric" placeholder="30-90" value="${isOther?esc(d.minutes):""}" style="${isOther?"":"display:none"}" aria-label="Minutes"></span></div>
+  <p class="hint" style="margin:6px 0 0">Every step adjusts to your class length. Learn always stays at 20%.</p>
+  <label class="l" for="f-size">Class size</label><input type="number" id="f-size" min="5" max="200" inputmode="numeric" value="${esc(d.size)}" style="max-width:160px">
+  <label class="l" for="f-extra">Anything else? <span class="opt">(optional) For example: students are shy, there is no space to move</span></label><textarea id="f-extra" maxlength="400" style="min-height:70px">${esc(d.extra)}</textarea>`;
+}
+function stepCards(step, title, sub, bank, key){
+  const n = {Spark:2,Do:3,Commit:4}[step];
+  return `<div class="step-head"><div><div class="kicker">Step ${n} of 5</div><h2>${title}</h2></div>${watchBtn(step)}</div>
+  <p class="muted" style="margin:4px 0 0">${sub}</p>
+  ${step==="Spark"?`<button class="btn ghost small" id="surprise">🎲 Surprise me</button>`:""}
+  <div class="cards">${bank.map(o=>`<button class="card-opt ${draft[key]===o.id?"on":""}" data-pick="${o.id}" aria-pressed="${draft[key]===o.id}">
+    <div class="tags">${step==="Do"?`<span class="tag">Built on your key points</span>`:`<span class="tag">3 to 5 min</span><span class="tag">Whole class</span><span class="tag">No props</span>`}${o.sig?`<span class="tag sig">Signature</span>`:""}</div>
+    <h3>${esc(o.name)}</h3><p>${esc(o.how)}</p>${o.unit?`<span class="note">Best for the end of a unit or project, not every lesson.</span>`:""}</button>`).join("")}</div>`;
+}
+function stepReview(){
+  const d=draft, T=timings(d.minutes);
+  return `<div class="step-head"><div><div class="kicker">Step 5 of 5</div><h2>Check and create</h2></div></div>
+  <div class="panel summary" style="margin-top:10px"><dl style="margin:0">
+   <dt>Lesson <a class="edit" href="#" data-go="1">Edit</a></dt><dd>${esc(subjOf(d))}, Grade ${esc(d.grade)}: <b>${esc(d.topic)}</b>${d.sub?` (${esc(d.sub)})`:""}</dd>
+   <dt>Key points</dt><dd>${d.kps.filter(Boolean).map(esc).join("<br>")}</dd>
+   <dt>Class</dt><dd>${esc(d.size)} students, ${esc(d.minutes)} minutes</dd>
+   <dt>Spark <a class="edit" href="#" data-go="2">Edit</a></dt><dd>${esc(byId(SPARKS,d.spark).name)}</dd>
+   <dt>Do <a class="edit" href="#" data-go="3">Edit</a></dt><dd>${esc(byId(DOS,d.doo).name)}</dd>
+   <dt>Commit <a class="edit" href="#" data-go="4">Edit</a></dt><dd>${esc(byId(COMMITS,d.commit).name)}</dd>
+  </dl></div>
+  <p class="hint" style="margin-top:12px">Timings: ${ORDER.map(s=>`${s} ${T[s]}`).join(" · ")} minutes. That is ${100-theoryPct}% experience and ${theoryPct}% explanation.</p>`;
+}
+function wireStep(s){
+  if(s===1){
+    const bind=(id,fn)=>{ const el=$(id); if(el) el.addEventListener("input",()=>{ fn(el.value); saveDraft(); }); };
+    bind("#f-subject",v=>draft.subject=v); bind("#f-topic",v=>draft.topic=v); bind("#f-sub",v=>draft.sub=v);
+    bind("#f-k0",v=>draft.kps[0]=v); bind("#f-k1",v=>draft.kps[1]=v); bind("#f-k2",v=>draft.kps[2]=v);
+    bind("#f-hl",v=>draft.hl=v); bind("#f-size",v=>draft.size=v); bind("#f-extra",v=>draft.extra=v);
+    bind("#f-min",v=>draft.minutes=v);
+    document.querySelectorAll("[data-grade]").forEach(b=>b.onclick=()=>{ draft.grade=b.dataset.grade; saveDraft(); document.querySelectorAll("[data-grade]").forEach(x=>x.classList.toggle("on",x===b)); });
+    const clearMin=()=>document.querySelectorAll("[data-min],#min-other-b").forEach(x=>x.classList.remove("on"));
+    document.querySelectorAll("[data-min]").forEach(b=>b.onclick=()=>{ draft.minutes=+b.dataset.min; saveDraft(); clearMin(); b.classList.add("on"); $("#f-min").style.display="none"; });
+    $("#min-other-b").onclick=()=>{ clearMin(); $("#min-other-b").classList.add("on"); const i=$("#f-min"); i.style.display=""; i.focus(); draft.minutes=i.value; saveDraft(); };
+  }
+  const key = {2:"spark",3:"doo",4:"commit"}[s];
+  if(key){
+    document.querySelectorAll("[data-pick]").forEach(b=>b.onclick=()=>{ draft[key]=b.dataset.pick; saveDraft(); document.querySelectorAll("[data-pick]").forEach(x=>{x.classList.toggle("on",x===b); x.setAttribute("aria-pressed",x===b);}); $("#err").textContent=""; });
+    if($("#surprise")) $("#surprise").onclick=()=>{ const o=SPARKS[Math.floor(Math.random()*SPARKS.length)]; draft.spark=o.id; saveDraft(); viewCreate(); toast(`Spark: ${o.name}`); };
+  }
+}
+function validate(s){
+  const d=draft;
+  if(s===1){
+    if(!clean(d.subject)) return "Please pick or type a subject.";
+    if(!d.grade) return "Please choose Grade 11 or 12.";
+    if(!clean(d.topic)) return "Please type your topic.";
+    if(!clean(d.kps[0])) return "Please add at least one key point.";
+    const m=parseInt(d.minutes); if(!m) return "Please choose how long your class is.";
+    if(m<30||m>90) return "Class length must be between 30 and 90 minutes.";
+    const n=parseInt(d.size); if(!n||n<5||n>200) return "Please enter a class size between 5 and 200.";
+  }
+  if(s===2 && !d.spark) return "Please pick one Spark.";
+  if(s===3 && !d.doo) return "Please pick one Do activity.";
+  if(s===4 && !d.commit) return "Please pick one Commit.";
+  return "";
+}
+function createLesson(){
+  for(let k=1;k<=4;k++){ const e=validate(k); if(e){ draft.step=k; saveDraft(); viewCreate(); showErr(e); return; } }
+  const all = lessons(); const now=Date.now();
+  const rec = {v:DATA_VERSION, id: draft.editing || uid(), created: now, updated: now,
+    subject:clean(draft.subject), grade:draft.grade, topic:clean(draft.topic), sub:clean(draft.sub),
+    kps:draft.kps.map(clean), hl:draft.hl, size:parseInt(draft.size)||60, minutes:parseInt(draft.minutes)||45, extra:draft.extra,
+    spark:draft.spark, doo:draft.doo, commit:draft.commit};
+  const i = all.findIndex(x=>x.id===rec.id);
+  if(i>=0){ rec.created = all[i].created; all[i]=rec; } else all.unshift(rec);
+  saveLessons(all);
+  store.del("ac_draft"); draft=null;
+  const bar=$("#bar"); if(bar) bar.remove();
+  go("#/lesson/"+rec.id);
+  toast("Lesson saved on this device");
+}
+
+/* ===================== LESSON VIEW ===================== */
+function viewLesson(id){
+  const L = lessons().find(x=>x.id===id);
+  if(!L){ $("#app").innerHTML=`<h1>Lesson not found</h1><p>It may have been deleted, or it was saved on another device.</p><a class="btn primary" href="#/my-lessons">My lessons</a>`; return; }
+  const R = buildLesson(L);
+  const tb = ORDER.map(s=>`<span class="${s==="Learn"?"t":""}" style="flex:${R.minutes[s]}" title="${s} ${R.minutes[s]} min">${R.minutes[s]>=6?`${s} ${R.minutes[s]}`:R.minutes[s]}</span>`).join("");
+  $("#app").innerHTML = `
+  <div class="lesson-head">
+    <div class="kicker">Your Spark-to-Commit™ lesson</div>
+    <h1>${esc(L.topic)}</h1>
+    <div><span class="pill">${esc(subjOf(L))}</span><span class="pill">Grade ${esc(L.grade)}</span><span class="pill">${R.total} min</span><span class="pill">${esc(L.size)} students</span>${L.sub?`<span class="pill">${esc(L.sub)}</span>`:""}</div>
+    <div class="bigidea">Big idea: <span class="hl">${esc(R.bigIdea)}</span></div>
+    <div class="timebar">${tb}</div>
+    <div class="tb-note"><span class="hand">80% experience</span><span class="hand">20% explain</span></div>
+  </div>
+  <div class="actions">
+    <button class="btn primary" id="a-pdf">⬇ Download PDF</button>
+    <button class="btn" id="a-print">🖨 Print</button>
+    <button class="btn" id="a-share">↗ Share</button>
+    <button class="btn dark" id="a-ai">✨ Make it richer with AI</button>
+  </div>
+  <p class="hint" style="margin-top:-4px">Your PDF has three parts: the one-page lesson plan, six pocket cue cards to hold while you teach, and four student commitment cards per page.</p>
+  ${ORDER.map((s,i)=>stepBlock(s,i,R)).join("")}
+  <p class="check">Check every fact against your own textbook before class. Text in [square brackets] is for you to fill in.</p>
+  <div class="actions">
+    <button class="btn small" id="edit">Edit lesson</button>
+    <button class="btn small" id="dup">Duplicate</button>
+    <button class="btn small" id="del">Delete</button>
+  </div>`;
+  $("#a-pdf").onclick=()=>downloadPDF(L,R);
+  $("#a-print").onclick=()=>printMenu(L,R);
+  $("#a-share").onclick=()=>shareLesson(L,R);
+  $("#a-ai").onclick=()=>richer(L,R);
+  $("#edit").onclick=()=>{ draft={...blankDraft(), ...JSON.parse(JSON.stringify(L)), step:5, editing:L.id}; draft.kps=[...(L.kps||[]),"","",""].slice(0,3); saveDraft(); go("#/create"); };
+  $("#dup").onclick=()=>{ const all=lessons(); const c={...L, id:uid(), topic:L.topic+" (copy)", created:Date.now(), updated:Date.now()}; all.unshift(c); saveLessons(all); toast("Copy saved"); go("#/lesson/"+c.id); };
+  $("#del").onclick=()=>confirmBox(`Delete "${esc(L.topic)}"?`,"This removes it from this device. It cannot be undone.","Delete",()=>{ saveLessons(lessons().filter(x=>x.id!==L.id)); toast("Lesson deleted"); go("#/my-lessons"); });
+}
+function stepName(s,R){ return s==="Spark"?R.spark.name:s==="Do"?R.doo.name:s==="Commit"?R.commit.name:""; }
+function stepBlock(s,i,R){
+  const st=R.steps[s];
+  const extra = s==="Learn" ? `<h4>Key points to note</h4><ul>${R.learnPoints.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : "";
+  return `<section class="stepblock"><div class="sh"><span class="num">${i+1}</span><h3>${s}${stepName(s,R)?`: ${esc(stepName(s,R))}`:""}</h3><span class="min">${R.minutes[s]} min</span></div>
+   <p class="purpose">${STEP_INFO[s].purpose}</p>
+   <h4>Teacher says</h4><ul class="say">${st.teacherSays.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+   <h4>Students do</h4><ul>${st.studentsDo.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+   ${extra}
+   ${st.prep?`<div class="prep"><b>Before class:</b> ${esc(st.prep)}</div>`:""}
+   ${st.tips&&st.tips.length?`<p class="hint" style="margin:8px 0 0">Tip: ${esc(st.tips[0])}</p>`:""}
+  </section>`;
+}
+
+/* ===================== DOCUMENT (print + PDF) ===================== */
+function docPlan(L,R){
+  const len = (L.topic||"").length + (L.kps||[]).join("").length + (clean(L.hl)?60:0);
+  const tb = ORDER.map(s=>`<span class="${s==="Learn"?"t":""}" style="flex:${R.minutes[s]}">${s} ${R.minutes[s]}</span>`).join("");
+  return `<section class="page plan ${len>190?"dense":""}">
+   <div class="ph1"><div><h1>${esc(L.topic)}</h1><div class="meta">${esc(subjOf(L))} · Grade ${esc(L.grade)} · ${R.total} minutes · ${esc(L.size)} students</div></div><div class="brand"><b>Anubhava</b> Classrooms<br>Spark-to-Commit™ lesson plan</div></div>
+   <div class="big">Big idea: ${esc(R.bigIdea)}</div>
+   <div class="tbar">${tb}</div>
+   <div class="grid">${ORDER.map((s,i)=>{ const st=R.steps[s];
+     return `<div class="st"><h3>${i+1}. ${s} <span>${R.minutes[s]} min</span></h3><p class="pp">${esc(stepName(s,R)||STEP_INFO[s].purpose)}</p>
+     <h4>Teacher says</h4><ul>${st.teacherSays.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+     ${s==="Learn"?`<h4>Key points</h4><ul>${R.learnPoints.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<h4>Students do</h4><ul>${st.studentsDo.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`}
+     ${st.prep?`<div class="prep"><b>Before class:</b> ${esc(st.prep)}</div>`:""}</div>`;}).join("")}</div>
+   <div class="foot"><span>Check facts against your textbook. Fill in text in [square brackets].</span><span>80% experience · 20% explanation</span></div>
+  </section>`;
+}
+function docPocket(L,R){
+  return `<section class="page"><div class="cut">✂ Pocket cue cards: cut along the dotted lines and hold them while you teach · ${esc(L.topic)}</div>
+  <div class="pocket">${ORDER.map((s,i)=>{ const st=R.steps[s]; const lines = st.teacherSays.slice(0, s==="Spark"||s==="Reflect"?6:5);
+    return `<div class="pc"><div class="ptop"><span class="n">${i+1}</span><span class="m">${R.minutes[s]} min</span></div>
+    <h3>${s}</h3><div class="what">${esc(stepName(s,R)||STEP_INFO[s].purpose)}</div>
+    <ul>${lines.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+    <div class="tp">${esc((st.tips&&st.tips[0])||"")}</div></div>`; }).join("")}</div></section>`;
+}
+function studentCard(L,R){
+  const c=R.card;
+  const body = c.rows ? c.rows.map(r=>`<div class="q"><span class="box"></span>${r}: I will…</div><div class="ln"></div><div class="ln"></div>`).join("")
+    : c.q.map(q=>`<div class="q">${esc(q)}</div><div class="ln"></div><div class="ln"></div>${c.q.length<3?'<div class="ln"></div>':""}`).join("");
+  const sig = c.title==="24-Hour Challenge"||c.title==="24-7-30 Challenge";
+  return `<div class="sc"><div class="brand">Anubhava Classrooms · ${sig?"Rupa's Signature Challenge":"My commitment"}</div>
+  <h2><span>${esc(c.title)}</span></h2><div class="topic">${esc(subjOf(L))} · ${esc(L.topic)}</div>${body}
+  <div class="sign">${c.sign.map(x=>`<div>${esc(x)}:</div>`).join("")}</div></div>`;
+}
+function docStudent(L,R){
+  const one=studentCard(L,R);
+  return `<section class="page"><div class="cut">✂ Student commitment cards: 4 per page · cut along the dotted lines</div><div class="sgrid">${one+one+one+one}</div></section>`;
+}
+function buildDoc(L,R,parts){
+  const html = parts.map(p=>p==="plan"?docPlan(L,R):p==="pocket"?docPocket(L,R):docStudent(L,R)).join("");
+  return `<div class="pdoc">${html}</div>`;
+}
+function printParts(L,R,parts){
+  $("#print-area").innerHTML = buildDoc(L,R,parts);
+  closeModal();
+  setTimeout(()=>window.print(),80);
+}
+window.addEventListener("afterprint",()=>{ $("#print-area").innerHTML=""; });
+function printMenu(L,R){
+  modal(`<h2>What would you like to print?</h2>
+  <button class="opt-row" data-p="plan"><span class="ic">📄</span><span><b>Lesson plan</b><span>One A4 page with all six steps</span></span></button>
+  <button class="opt-row" data-p="pocket"><span class="ic">🃏</span><span><b>Pocket cue cards</b><span>Six cards, one per step, to hold while you teach</span></span></button>
+  <button class="opt-row" data-p="student"><span class="ic">✍️</span><span><b>Student commitment cards</b><span>Four per page, ready to cut</span></span></button>
+  <button class="opt-row" data-p="all"><span class="ic">🗂️</span><span><b>Everything</b><span>All three, three pages</span></span></button>
+  <button class="btn ghost" id="m-close">Cancel</button>`, ()=>{
+    $("#m-close").onclick=closeModal;
+    document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{ const p=b.dataset.p; printParts(L,R, p==="all"?["plan","pocket","student"]:[p]); });
+  });
+}
+
+/* ---------- PDF (html2pdf loaded only when needed) ---------- */
+let pdfLib = null;
+function loadPdfLib(){
+  if(window.html2pdf) return Promise.resolve(window.html2pdf);
+  if(pdfLib) return pdfLib;
+  pdfLib = new Promise((res,rej)=>{
+    const s=document.createElement("script");
+    s.src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js";
+    s.onload=()=> window.html2pdf ? res(window.html2pdf) : rej(new Error("no lib"));
+    s.onerror=()=>{ pdfLib=null; rej(new Error("load failed")); };
+    document.head.appendChild(s);
+    setTimeout(()=>{ if(!window.html2pdf){ pdfLib=null; rej(new Error("timeout")); } }, 15000);
+  });
+  return pdfLib;
+}
+const fileName = L => `Anubhava-${clean(L.topic).replace(/[^A-Za-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,40)||"lesson"}.pdf`;
+function pdfWorker(L,R){
+  const holder=document.createElement("div");
+  holder.style.cssText="position:fixed;left:-10000px;top:0;width:210mm;background:#fff";
+  holder.innerHTML=buildDoc(L,R,["plan","pocket","student"]);
+  document.body.appendChild(holder);
+  const el=holder.firstElementChild;
+  const worker = window.html2pdf().set({
+    margin:0, filename:fileName(L), image:{type:"jpeg",quality:0.95},
+    html2canvas:{scale:2,useCORS:true,backgroundColor:"#ffffff"},
+    jsPDF:{unit:"mm",format:"a4",orientation:"portrait"},
+    pagebreak:{mode:["css"],before:".page + .page"}
+  }).from(el);
+  return {worker, done:()=>holder.remove()};
+}
+async function makePdfBlob(L,R){
+  await loadPdfLib();
+  const {worker,done}=pdfWorker(L,R);
+  try{ return await worker.outputPdf("blob"); } finally { done(); }
+}
+async function downloadPDF(L,R){
+  const btn=$("#a-pdf"); const label=btn.innerHTML; btn.disabled=true; btn.innerHTML="Preparing PDF…";
+  try{
+    await loadPdfLib();
+    const {worker,done}=pdfWorker(L,R);
+    try{ await worker.save(); } finally { done(); }
+    toast("PDF downloaded");
+  }catch(e){
+    modal(`<h2>Save it as a PDF</h2><p>The download did not start, often because there is no internet. You can still save a PDF: tap <b>Save as PDF</b> in the print screen that opens next.</p>
+      <div class="row"><button class="btn primary" id="m-print">Open print screen</button><button class="btn ghost" id="m-close">Cancel</button></div>`, ()=>{
+      $("#m-close").onclick=closeModal; $("#m-print").onclick=()=>printParts(L,R,["plan","pocket","student"]); });
+  }finally{ btn.disabled=false; btn.innerHTML=label; }
+}
+
+/* ---------- Share ---------- */
+async function shareLesson(L,R){
+  const text = shareText(L,R);
+  const btn=$("#a-share"); const label=btn.innerHTML;
+  if(navigator.share){
+    try{
+      btn.disabled=true; btn.innerHTML="Preparing…";
+      let shared=false;
+      try{
+        const blob = await makePdfBlob(L,R);
+        const file = new File([blob], fileName(L), {type:"application/pdf"});
+        if(navigator.canShare && navigator.canShare({files:[file]})){
+          await navigator.share({files:[file], title:clean(L.topic), text:`${clean(L.topic)}: Spark-to-Commit™ lesson`});
+          shared=true;
+        }
+      }catch(err){ if(err && err.name==="AbortError"){ return; } }
+      if(!shared){ await navigator.share({title:clean(L.topic), text}); }
+      return;
+    }catch(err){ if(err && err.name==="AbortError") return; }
+    finally{ btn.disabled=false; btn.innerHTML=label; }
+  }
+  const wa = "https://wa.me/?text="+encodeURIComponent(text);
+  const mail = "mailto:?subject="+encodeURIComponent("Lesson plan: "+clean(L.topic))+"&body="+encodeURIComponent(text);
+  modal(`<h2>Share this lesson</h2><p class="muted small">Sends a short summary with the link. To send the full lesson, download the PDF first and attach it.</p>
+   <a class="opt-row" href="${wa}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><span class="ic">💬</span><span><b>WhatsApp</b><span>Send to yourself or a colleague</span></span></a>
+   <a class="opt-row" href="${mail}" style="text-decoration:none;color:inherit"><span class="ic">✉️</span><span><b>Email</b><span>Opens your email app</span></span></a>
+   <button class="opt-row" id="m-copy"><span class="ic">📋</span><span><b>Copy text</b><span>Paste it anywhere</span></span></button>
+   <button class="btn ghost" id="m-close">Close</button>`, ()=>{
+    $("#m-close").onclick=closeModal;
+    $("#m-copy").onclick=()=>copyText(text).then(ok=>toast(ok?"Copied":"Could not copy"));
+  });
+}
+function copyText(text){
+  const fb=()=>{ try{ const t=document.createElement("textarea"); t.value=text; t.style.position="fixed"; t.style.opacity="0"; document.body.appendChild(t); t.select(); const ok=document.execCommand("copy"); t.remove(); return ok;}catch(e){ return false; } };
+  if(navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text).then(()=>true).catch(()=>fb());
+  return Promise.resolve(fb());
+}
+
+/* ---------- Richer with AI ---------- */
+function richer(L,R){
+  const text = aiPrompt(L, R);
+  copyText(text).then(ok => modal(`<h2>${ok?"Prompt copied ✓":"Copy this prompt"}</h2>
+    <p>${ok?"Paste it into ChatGPT or Gemini to add ready content, a story hook and extra questions.":"Select all the text below, copy it, then paste it into ChatGPT or Gemini."}</p>
+    <textarea id="ai-text" style="min-height:${ok?120:220}px;font-size:13px" readonly>${esc(text)}</textarea>
+    <div class="row" style="margin-top:14px"><a class="btn primary" href="https://chatgpt.com" target="_blank" rel="noopener">Open ChatGPT</a><a class="btn" href="https://gemini.google.com" target="_blank" rel="noopener">Open Gemini</a><button class="btn ghost" id="m-close">Close</button></div>`, ()=>$("#m-close").onclick=closeModal));
+}
+
+/* ===================== MY LESSONS ===================== */
+function viewMy(){
+  const l=lessons();
+  $("#app").innerHTML = `<h1>My lessons</h1><p class="muted">Saved on this device only. Nobody else can see them.</p>
+  <div class="panel">${l.length? l.map(itemHTML).join("") : `<p style="margin:0">No lessons yet. Create your first one in about 10 minutes.</p>`}</div>
+  <div class="row" style="margin-top:16px"><a class="btn primary" href="#/create" id="go-new2">Create a lesson</a><button class="btn" id="try2">Try a sample</button></div>
+  <p style="margin-top:30px"><button class="btn small" id="clear">Clear all my data</button></p>`;
+  $("#go-new2").onclick=e=>{e.preventDefault(); startNew();};
+  $("#try2").onclick=openSamples;
+  $("#clear").onclick=()=>confirmBox("Clear all your data?","This deletes every saved lesson and your unfinished draft from this device. It cannot be undone.","Yes, clear everything",()=>{ store.del("ac_lessons"); store.del("ac_draft"); draft=null; toast("All data cleared"); viewMy(); });
+}
+
+/* ===================== HOW IT WORKS ===================== */
+function loopSVG(){
+  const T=timings(45);
+  const lab=(s)=>`${T[s]} min · ${Math.round(T[s]/45*100)}%`;
+  const box=(x,y,w,s,i,fs1,fs2)=>{ const th=s==="Learn";
+    return `<g transform="translate(${x},${y})"><rect x="0" y="0" width="${w}" height="72" rx="14" fill="${th?"#E3F0EF":"#F4A300"}" stroke="${th?"#0B5563":"#F4A300"}" stroke-width="3" ${th?'stroke-dasharray="7 5"':""}/>
+    <text x="16" y="32" font-family="Poppins,Arial" font-weight="700" font-size="${fs1}" fill="#0F2328">${i+1}. ${s}</text>
+    <text x="16" y="58" font-family="Noto Sans,Arial" font-size="${fs2}" fill="#38494D">${lab(s)}</text></g>`; };
+  const hand=(x,y,t,fs,c,anchor)=>`<text x="${x}" y="${y}" text-anchor="${anchor||"middle"}" font-family="Poppins,Arial" font-weight="600" font-size="${fs}" fill="${c||"#0B5563"}">${t}</text>`;
+  const pos=[[150,58],[410,58],[540,214],[410,370],[150,370],[20,214]];
+  const wide = `<svg class="wide-svg" viewBox="0 0 760 500" role="img" aria-label="The six steps of Spark-to-Commit in a loop: open, explore, close">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0B5563"/></marker></defs>
+  <path d="M352 94 L406 94 M600 132 L630 208 M630 288 L600 366 M408 406 L354 406 M150 366 L118 288 M118 208 L150 132" stroke="#0B5563" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+  <ellipse cx="380" cy="250" rx="150" ry="70" fill="#FFF1D2" stroke="none"/>
+  ${hand(380,244,"80% experience",28,"#0F2328")}${hand(380,276,"20% explanation",20)}
+  ${ORDER.map((s,i)=>box(pos[i][0],pos[i][1],200,s,i,24,16)).join("")}
+  ${hand(380,38,"open the room",20)}${hand(690,190,"explore",20)}${hand(380,476,"close with action",20)}
+  </svg>`;
+  const tall = `<svg class="tall" viewBox="0 0 360 640" role="img" aria-label="The six steps of Spark-to-Commit from top to bottom: open, explore, close">
+  <defs><marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0B5563"/></marker></defs>
+  ${ORDER.map((s,i)=>box(14,14+i*98,214,s,i,23,17)).join("")}
+  ${ORDER.slice(0,5).map((s,i)=>`<path d="M121 ${88+i*98} L121 ${108+i*98}" stroke="#0B5563" stroke-width="3" marker-end="url(#ar2)"/>`).join("")}
+  ${[0,2,4].map((k,j)=>`<path d="M244 ${20+k*98} q14 0 14 14 v${150-28} q0 14 -14 14" fill="none" stroke="#0B5563" stroke-width="2.5"/>`).join("")}
+  ${hand(306,108,"open",20)}${hand(306,304,"explore",20)}${hand(306,500,"close",20)}
+  </svg>`;
+  return wide + tall;
+}
+function viewHow(){
+  const T=timings(45);
+  $("#app").innerHTML = `<div class="kicker">The method</div><h1>How <span class="hl">Spark-to-Commit™</span> works</h1>
+  <p class="lead" style="font-size:18px;max-width:680px">Every lesson follows six steps. Students spend 80% of the class doing, talking and deciding, and 20% on the concept. The concept lands better because they have just lived it.</p>
+  <div class="loop">${loopSVG()}</div>\n  <p style="margin:10px 0 0;font-weight:700">80% of the class is experience. Only the Learn step (dotted) is explanation.</p>
+  <p class="hint">Timings shown for a 45-minute class.</p>
+  <div class="section"><h2>Built on Kolb's experiential learning cycle</h2>
+  <p>David Kolb's experiential learning cycle (1984) shows how people learn from experience in four stages. Spark-to-Commit™ follows those four stages, then adds two steps that classrooms need: a Spark to open the room and a Commit to turn learning into action.</p>
+  <div class="kolbmap">
+    <div><b>Concrete experience</b>Do: students try something</div>
+    <div><b>Reflective observation</b>Reflect: they talk about what happened</div>
+    <div><b>Abstract conceptualisation</b>Learn: the concept gets a name</div>
+    <div><b>Active experimentation</b>Apply: they use it on a new question</div>
+  </div>
+  <p class="hint" style="margin-top:10px">Added by Spark-to-Commit™: <b>Spark</b> before the cycle and <b>Commit</b> after it.</p></div>
+
+  <div class="section"><h2>The six steps</h2>
+  ${ORDER.map((s,i)=>`<div class="how-step"><span class="num">${i+1}</span><div><h3>${s} <span class="muted small">· ${Math.round(T[s]/45*100)}% of the class</span></h3><p>${STEP_INFO[s].purpose}</p>${watchBtn(s)}</div></div>`).join("")}
+  </div>
+
+  <div class="section"><h2>What you get</h2>
+  <div class="out-grid">
+    <div class="out"><div class="mini">${miniPlan()}</div><h3>Lesson plan</h3><p class="small">One A4 page with all six steps, timings, teacher words and prep notes.</p></div>
+    <div class="out"><div class="mini">${miniGrid(3,2)}</div><h3>Pocket cue cards</h3><p class="small">Six small cards, one per step. Cut them out and hold them while you teach.</p></div>
+    <div class="out"><div class="mini">${miniGrid(2,2)}</div><h3>Student commitment cards</h3><p class="small">Four per page. Every student writes the action they will take.</p></div>
+  </div>
+  <p style="margin-top:14px"><b>Download PDF</b> saves all three in one file. <b>Print</b> lets you pick one. <b>Share</b> sends the lesson to WhatsApp, email or Drive from your phone.</p></div>
+
+  <div class="section"><h2>Spark-to-Commit™ in action</h2>
+  <p class="gal-h">In classrooms</p>
+  <div class="gallery">
+    <figure><div class="photo"><img src="img/classroom.jpg" alt="Rupa in a classroom while students stand and work in pairs" loading="lazy" width="1000" height="750"></div><figcaption>Students on their feet, working in pairs, in a regular classroom with fixed benches</figcaption></figure>
+    <figure><div class="photo"><img src="img/students.jpg" alt="Rupa coaching a small group of college students" loading="lazy" width="1000" height="750"></div><figcaption>A small-group activity with college students</figcaption></figure>
+  </div>
+  <p class="gal-h">In corporate and public sector training</p>
+  <div class="gallery">
+    <figure><div class="photo"><img src="img/powergrid.jpg" alt="POWERGRID managers holding their sticky-note charts" loading="lazy" width="1000" height="750"></div><figcaption>POWERGRID managers with the plans they built during the session</figcaption></figure>
+    <figure><div class="photo"><img src="img/hal.jpg" alt="Women leaders at HAL during an energizer" loading="lazy" width="1000" height="750"></div><figcaption>A Spark with women leaders at HAL, during the RISE Arc™ programme</figcaption></figure>
+  </div></div>
+  <a class="btn primary" href="#/create" id="go-new3">Create a lesson</a>`;
+  document.querySelectorAll("[data-watch]").forEach(b=>b.onclick=()=>openVideo(b.dataset.watch));
+  $("#go-new3").onclick=e=>{e.preventDefault(); startNew();};
+}
+function miniPlan(){ return `<svg viewBox="0 0 200 92" width="100%" height="100%" preserveAspectRatio="none"><rect x="10" y="8" width="90" height="8" fill="#0B5563"/><rect x="10" y="22" width="180" height="6" fill="#F4A300"/>${[0,1,2].map(r=>[0,1].map(c=>`<rect x="${10+c*92}" y="${34+r*19}" width="88" height="16" rx="3" fill="#fff" stroke="#0B5563"/>`).join("")).join("")}</svg>`; }
+function miniGrid(rows,cols){ let s=`<svg viewBox="0 0 200 92" width="100%" height="100%" preserveAspectRatio="none">`; const w=180/cols,h=76/rows; for(let r=0;r<rows;r++)for(let c=0;c<cols;c++) s+=`<rect x="${10+c*w}" y="${8+r*h}" width="${w}" height="${h}" fill="${(r+c)%2?"#fff":"#FFF1D2"}" stroke="#888" stroke-dasharray="4 3"/>`; return s+"</svg>"; }
+
+/* ===================== ABOUT ===================== */
+const GALLERY = [
+  ["sveri.jpg","Rupa speaking to a large audience of students seated in an open-air amphitheatre","Addressing 3,500 students at SVERI","wide"],
+  ["hal_group.jpg","Women leaders of HAL holding up the drawings they made during the workshop","RISE Arc™ leadership workshop for women leaders, HAL"],
+  ["ongc.jpg","Rupa leading a session for senior leaders in a boardroom","Critical Thinking LENS™ for senior leaders, ONGC"],
+  ["quantiphi.jpg","Rupa running a workshop with participants seated on tiered steps","“Signal over Noise” interviewing workshop, Quantiphi Analytics"],
+  ["christ.jpg","Panel on stage at a corporate conclave, with Rupa in the moderator's seat","Moderator, ESPRIT Corporate Conclave, Christ University"],
+  ["apimr.jpg","Rupa speaking with a microphone next to a slide titled Ride the WAVE","\u201cRide the WAVE\u201d keynote, APIMR conference"],
+  ["amphenol.jpg","A large crowd of women with their hands raised during a keynote","Women's Day keynote, Amphenol Interconnect India"]
+];
+function viewAbout(){
+  $("#app").innerHTML = `
+  <section class="about-hero">
+    <div>
+      <div class="kicker">About</div>
+      <h1>Built by a facilitator, <span class="hl">for every teacher</span></h1>
+      <p style="font-size:18px">Anubhava means <i>experience</i>. Anubhava Classrooms puts years of experiential facilitation into a free tool, so any teacher can run a lesson where students learn by doing.</p>
+      <div class="facts">
+        <div class="fact"><b>25+ years</b><span>in the corporate and business world</span></div>
+        <div class="fact"><b>11 years</b><span>of experiential facilitation</span></div>
+        <div class="fact"><b>3,500</b><span>people in a single live session</span></div>
+        <div class="fact"><b>24</b><span>countries her clients come from</span></div>
+      </div>
+    </div>
+    <div class="portrait"><img src="img/rupa.jpg" alt="Rupa Patil in a black saree" width="640" height="800"><span class="tag-note">Rupa Patil<small>Founder, Weekend Nuts</small></span></div>
+  </section>
+
+  <div class="section"><h2>Rupa Patil</h2>
+  <p>Leadership development facilitator, coach, author, speaker, and founder of Weekend Nuts. Rupa began her career in global technology companies, including Akamai, Talisma and TCS, where she led customer experience and support teams across time zones. For the last 11 years she has designed and run experiential programmes for public sector organisations, companies, entrepreneurs and colleges.</p>
+  <p>Her programmes are designed around Kolb's experiential learning cycle. Spark-to-Commit™ grew out of that work: what makes a room of 30 managers or 3,500 students lean in, think, and leave with a plan.</p>
+  </div>
+
+  <div class="section"><h2>Why 80% experience, 20% explanation</h2>
+  <p>Most classes run the other way round: a long explanation and a few minutes for questions. Kolb's cycle shows that people learn best when they experience something first, reflect on it, make sense of it, and then try it out. Spark-to-Commit™ follows that cycle, so students try the idea first and hear the concept once it has something to stick to. They close by committing to one action.</p>
+  <p>India's National Education Policy 2020 asks for experiential learning at every stage of school education (NEP 2020, paragraph 4.6). Anubhava Classrooms turns that into a plan a teacher can print and use the next morning.</p>
+  </div>
+
+  <div class="section"><h2>Where Rupa has facilitated</h2>
+  <div class="clients">
+    <div><h3 style="font-size:17px;font-weight:600">Public sector and corporates</h3><ul class="ps"><li>HAL</li><li>Power Grid Corporation of India</li><li>ONGC</li><li>Quantiphi Analytics</li><li>Amphenol</li><li>Scientific Games</li><li class="more">and more</li></ul></div>
+    <div><h3 style="font-size:17px;font-weight:600">Colleges and universities</h3><ul><li>APIMR</li><li>KLE College of Engineering</li><li>Sir M. Visvesvaraya Institute of Technology, Bengaluru</li><li>SVERI</li><li>CABM</li><li>ALARD University</li></ul></div>
+  </div></div>
+
+  <div class="section"><h2>In the room</h2>
+  <div class="gallery">${GALLERY.map(([f,alt,cap,w])=>`<figure class="${w||""}"><div class="photo"><img src="img/${f}" alt="${alt}" loading="lazy" width="${w?1400:1000}" height="${w?700:750}"></div><figcaption>${cap}</figcaption></figure>`).join("")}</div></div>
+
+  <div class="section"><h2>Recognition</h2>
+  <div class="recog"><img src="img/award.jpg" alt="The Sir M. Visvesvaraya Eminent Engineer Award 2025 trophy presented to Er. Rupa Patil" loading="lazy" width="600" height="800">
+  <div><p><b>Sir M. Visvesvaraya Eminent Engineer Award 2025</b><br>The Institution of Engineers (India), Solapur Local Centre.</p>
+  <p><b>Speaker of the Year 2026</b>, USA · <b>Most Inspirational Global Leadership Mentor 2025</b>, UK</p>
+  <p><b>Speaker</b>, Skill India Conclave 2024, Goa · <b>Moderator</b>, ESPRIT Corporate Conclave, Christ University, 2025</p></div></div></div>
+
+  <div class="section"><h2>The project</h2>
+  <p>Anubhava Classrooms is Rupa's project in the AI Careers for Women Fellowship 2.0, as a faculty fellow. It starts with women teachers of non-STEM subjects in Grades 11 and 12, in India's towns.</p>
+  <p>Next, it will be tested with teachers in real classrooms, then grow to more colleges, more languages and corporate trainers.</p></div>
+
+  <div class="section panel"><h2 style="margin-bottom:6px">Get in touch</h2>
+  <p style="margin:0">For pilots, Teacher Circles or partnerships: <b>rupa@weekendnuts.com</b> · <a href="https://weekendnuts.com" target="_blank" rel="noopener">weekendnuts.com</a></p></div>`;
+}
+
+/* ===================== MODALS ===================== */
+function modal(html, after){
+  closeModal();
+  const bg=document.createElement("div"); bg.className="modal-bg"; bg.id="modal";
+  bg.innerHTML=`<div class="modal" role="dialog" aria-modal="true">${html}</div>`;
+  bg.addEventListener("click",e=>{ if(e.target===bg) closeModal(); });
+  document.body.appendChild(bg); if(after) after();
+  const f=bg.querySelector("button,a,textarea"); if(f) f.focus({preventScroll:true});
+}
+function closeModal(){ const m=$("#modal"); if(m) m.remove(); }
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeModal(); });
+function confirmBox(title,msg,okText,fn){
+  modal(`<h2>${title}</h2><p>${msg}</p><div class="row"><button class="btn dark" id="m-ok">${okText}</button><button class="btn" id="m-no">Cancel</button></div>`);
+  $("#m-ok").onclick=()=>{ closeModal(); fn(); }; $("#m-no").onclick=closeModal;
+}
+function openVideo(step){
+  const id=VIDEOS[step];
+  modal(`<h2>${step}: how it works</h2>${id?`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}" title="${step} video" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`:`<div class="soon"><b>Video coming soon.</b><br>${STEP_INFO[step].purpose}</div>`}
+   <div class="row" style="margin-top:14px"><button class="btn" id="m-close">Close</button></div>`, ()=>$("#m-close").onclick=closeModal);
+}
+function openSamples(){
+  modal(`<h2>Try a sample lesson</h2><p class="muted small">Tap one to fill in the builder. Check it against your syllabus.</p>
+  ${SAMPLES.map((x,i)=>`<button class="opt-row" data-s="${i}"><span class="ic">📘</span><span><b>${esc(x.topic)}</b><span>${x.subject} · Grade ${x.grade}</span></span></button>`).join("")}
+  <button class="btn ghost" id="m-close">Close</button>`, ()=>{
+    $("#m-close").onclick=closeModal;
+    document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{ const x=SAMPLES[+b.dataset.s];
+      draft={...blankDraft(), subject:x.subject, grade:x.grade, topic:x.topic, kps:[...x.kps], minutes:45, spark:x.spark, doo:x.doo, commit:x.commit, step:5};
+      saveDraft(); closeModal(); go("#/create"); toast("Sample filled in. Tap 'Create my lesson'."); });
+  });
+}
+function openMenu(){
+  modal(`<h2>Menu</h2>
+  <a class="opt-row" href="#/how" style="text-decoration:none;color:inherit"><span class="ic">🔁</span><span><b>How it works</b><span>The six steps and what you get</span></span></a>
+  <a class="opt-row" href="#/about" style="text-decoration:none;color:inherit"><span class="ic">👋</span><span><b>About</b><span>Rupa Patil and the project</span></span></a>
+  <a class="opt-row" href="#/my-lessons" style="text-decoration:none;color:inherit"><span class="ic">📚</span><span><b>My lessons</b><span>Saved on this device</span></span></a>
+  <button class="btn ghost" id="m-close">Close</button>`, ()=>$("#m-close").onclick=closeModal);
+}
+$("#menu-b").onclick=openMenu;
+$("#nav-new").onclick=e=>{ e.preventDefault(); startNew(); };
+
+route();
+}
+</script>
+</body>
+</html>
